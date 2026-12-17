@@ -1,0 +1,984 @@
+
+#General settings
+[General]
+	#Global max damage reduction from artifacts in percentage
+	#Range: 0.01 ~ 1.0
+	Max_Damage_Reduction = 1.0
+	#Global max fire damage reduction from artifacts in percentage
+	#Range: 0.01 ~ 1.0
+	Max_Fire_Damage_Reduction = 1.0
+	#Global max damage increase from artifacts in percentage
+	#Range: 0.01 ~ 1000.0
+	Max_Damage_Increase = 2.0
+	#Enable debugging
+	Debug = false
+	#Stop the endermen from being able to target or be hurt by the ender dragon/dragon breath
+	Ender_Tweaks = true
+	#Enables loot tables from this mod
+	Enable_Loot_Tables = true
+	#Enables luck affecting artifact chanced based effects
+	Enable_Luck_Factor = true
+
+	#Mana Settings
+	[General.Mana]
+		#Default maximum mana the player starts with
+		Default_Max_Mana = 100.0
+		#Amount of mana that regenerates every second
+		Default_Mana_Regen = 2.0
+		#Enable using irons spellbooks mana system instead of this mods mana system
+		Spellbooks_Mana_System = true
+
+#Toggle for which artifacts or items are enabled/disabled
+[Toggles]
+	#Enable Bezoar
+	Bezoar = true
+	#Enable Vitamins
+	Vitamins = true
+	#Enable Fast Clock
+	Fast_Clock = true
+	#Enable Sunglasses
+	Sunglasses = true
+	#Enable Nectar
+	Nectar = true
+	#Enable Desert Charm
+	Desert_Charm = true
+	#Enable Shulker Heart
+	Shulker_Heart = true
+	#Enable Wither Shard
+	Wither_Shard = true
+	#Enable Sculk Lens
+	Sculk_Lens = true
+	#Enable Ice Crystal
+	Ice_Crystal = true
+	#Enable Withered Bezoar
+	Withered_Bezoar = true
+	#Enable Sculk Shades
+	Sculk_Shades = true
+	#Enable Shulked Clock
+	Shulked_Clock = true
+	#Enable Purification Charm
+	Purification_Charm = true
+	#Enable Obsidian Skull
+	Obsidian_Skull = true
+	#Enable Ankh Charm
+	Ankh_Charm = true
+	#Enable Cobalt Shield
+	Cobalt_Shield = true
+	#Enable Obsidian Shield
+	Obsidian_Shield = true
+	#Enable Ankh Shield
+	Ankh_Shield = true
+	#Enable Frosted Shield
+	Frosted_Shield = true
+	#Enable Melody Plushie
+	Melody_Plushie = true
+	#Enable Hero Shield
+	Hero_Shield = true
+	#Enable Mechanical Glove
+	Mechanical_Glove = true
+	#Enable Mechanical Claw
+	Mechanical_Claw = true
+	#Enable Echo Glove
+	Echo_Glove = true
+	#Enable Frost Gauntlet
+	Frost_Gauntlet = true
+	#Enable Enderian Scarf
+	Enderian_Scarf = true
+	#Enable True Enderian Scarf
+	True_Enderian_Scarf = true
+	#Enable Gilded Scarf
+	Gilded_Scarf = true
+	#Enable Balloon
+	Balloon = true
+	#Enable Lucky Emerald Ring
+	Lucky_Emerald_Ring = true
+	#Enable Ruby Ring
+	Ruby_Ring = true
+	#Enable Spectre Amulet
+	Spectre_Amulet = true
+	#Enable Venom Amulet
+	Venom_Amulet = true
+	#Enable Decay Amulet
+	Decay_Amulet = true
+	#Enable Necroplasm Amulet
+	Necroplasm_Amulet = true
+	#Enable Shackle
+	Shackle = true
+	#Enable Magic Quiver
+	Magic_Quiver = true
+	#Enable Envenomed Quiver
+	Envenomed_Quiver = true
+	#Enable Molten Quiver
+	Molten_Quiver = true
+	#Enable Frozen Quiver
+	Frozen_Quiver = true
+	#Enable Wooden Headgear
+	Wooden_Headgear = true
+	#Enable Golden Headgear
+	Golden_Headgear = true
+	#Enable Netherite Headgear
+	Netherite_Headgear = true
+	#Enable Enderian Eye
+	Enderian_Eye = true
+	#Enable Ender Dragon Claw
+	Ender_Dragon_Claw = true
+	#Enable Venom Stone
+	Venom_Stone = true
+	#Enable Decay Stone
+	Decay_Stone = true
+	#Enable Fire Stone
+	Fire_Stone = true
+	#Enable Ice Stone
+	Ice_Stone = true
+	#Enable Tainted Mirror
+	Tainted_Mirror = true
+	#Enable Natures Mantle
+	Natures_Mantle = true
+	#Enable Vanir Mask
+	Vanir_Mask = true
+	#Enable Leather Treads
+	Leather_Treads = true
+	#Enable Dune Treads
+	Dune_Treads = true
+	#Enable Blazing Treads
+	Blazing_Treads = true
+	#Enable Enderian Treads
+	Enderian_Treads = true
+	#Enable Sculk Treads
+	Sculk_Treads = true
+	#Enable Mechanical Gears
+	Mechanical_Gears = true
+	#Enable High Jumpers
+	High_Jumpers = true
+	#Enable Dragon Eye
+	Dragon_Eye = true
+	#Enable Stealth Manual
+	Stealth_Manual = true
+	#Enable Red Belt
+	Red_Belt = true
+	#Enable Rogue Belt
+	Rogue_Belt = true
+	#Enable Cursed Doll
+	Cursed_Doll = true
+	#Enable Shadow Aegis
+	Shadow_Aegis = true
+	#Enable Guardian Thorn Necklace
+	Guardian_Thorn_Necklace = true
+	#Enable Holy Mantle
+	Holy_Mantle = true
+	#Enable Broken Heart
+	Broken_Heart = true
+	#Enable Storm Fang
+	Storm_Fang = true
+	#Enable Sin Ring
+	Sin_Ring = true
+	#Enable Envy Ring
+	Envy_Ring = true
+	#Enable Wrath Ring
+	Wrath_Ring = true
+	#Enable Envy Soul
+	Envy_Soul = true
+	#Enable Wrath Soul
+	Wrath_Soul = true
+	#Enable Necklace
+	Necklace = true
+	#Enable Recall Potion
+	Recall_Potion = true
+	#Enable Wormhole Potion
+	Wormhole_Potion = true
+	#Enable Soul Elixir
+	Soul_Elixir = true
+	#Enable Grave Scroll
+	Grave_Scroll = true
+	#Enable Phantom Thread
+	Phantom_Thread = true
+	#Enable Shadow Dust
+	Shadow_Dust = true
+	#Enable Shadow Diamond
+	Shadow_Diamond = true
+	#Enable Artifact Upgrade Smithing Template
+	Artifact_Upgrade_Smithing_Template = true
+
+#Global artifact settings for all of their stats and abilities
+[Artifacts]
+
+	[Artifacts.Ankh_Charm]
+		#List of additional effects the ankh charm grants immunity to (e.g., minecraft:glowing, minecraft:slow_falling etc)
+		Additional_Effects = ["moreartifacts:virulent"]
+
+	[Artifacts.Ankh_Shield]
+		#Fire damage reduction in percentage
+		Fire_Damage_Reduction = 0.5
+		#List of additional effects the ankh shield grants immunity to (e.g., minecraft:glowing, minecraft:slow_falling etc)
+		Additional_Effects = ["moreartifacts:virulent"]
+
+	[Artifacts.Blazing_Treads]
+		#Speed increase gained in percentage
+		Speed_Increase = 0.1
+
+	[Artifacts.Broken_Heart]
+		#Damage increase for each broken heart the player has
+		Damage_Increase = 1.025
+
+	[Artifacts.Cursed_Doll]
+		#List of additional effects to blacklist being transferred  (e.g., minecraft:poison, minecraft:wither etc)
+		Blacklisted_Effects = []
+		#Curse enemy chance in percentage
+		Chance = 0.07
+		#Max level of an effect that can be transferred
+		Amplifier = 2
+		#Max duration of an effect that can be transferred in seconds
+		Duration = 60
+		#Percentage chance increase added to the base chance per luck attribute
+		#Range: 0.0 ~ 1.0
+		Luck_Factor = 0.01
+
+	[Artifacts.Decay_Amulet]
+		#Chance to apply wither
+		Wither_Chance = 0.4
+		#Level of wither inflicted
+		#Range: 1 ~ 5
+		Wither_Level = 1
+		#Duration of the wither effect in seconds
+		Duration = 5
+		#Percentage chance increase added to the base chance per luck attribute
+		#Range: 0.0 ~ 1.0
+		Luck_Factor = 0.05
+
+	[Artifacts.Decay_Stone]
+		#Increased damage dealt in percentage
+		Damage_Dealt = 1.2
+		#Chance to inflict wither
+		Chance = 0.25
+		#Level of the wither effect
+		#Range: 1 ~ 5
+		Wither_Level = 3
+		#Duration of the wither effect in seconds
+		Duration = 3
+		#Amount of hearts healed by the decay stone
+		Hearts = 1
+		#Percentage chance increase added to the base chance per luck attribute
+		#Range: 0.0 ~ 1.0
+		Luck_Factor = 0.025
+
+	[Artifacts.Dune_Treads]
+		#Speed increase gained in percentage
+		Speed_Increase = 0.05
+		#Speed increase when on sand gained in percentage
+		Sand_Speed_Increase = 0.1
+
+	[Artifacts.Echo_Glove]
+		#Damage increased in percentage
+		Damage_Increase = 0.05
+		#Attack speed increased in percentage
+		Attack_Speed_Increase = 0.25
+		#Chance to ignore invulnerability frames on hit
+		Ignore_Chance = 0.1
+		#Percentage chance increase added to the base chance per luck attribute
+		#Range: 0.0 ~ 1.0
+		Luck_Factor = 0.02
+
+	[Artifacts.Ender_Dragon_Claw]
+		#Increased damage dealt in percentage
+		Damage_Dealt = 1.5
+		#Chance to increase damage dealt
+		Chance = 0.1
+		#Percentage chance increase added to the base chance per luck attribute
+		#Range: 0.0 ~ 1.0
+		Luck_Factor = 0.01
+
+	[Artifacts.Ender_Dragon_Eye]
+		#Chance to summon endermen to fight for you when hit in percentage
+		Summon_Chance = 0.05
+		#Distance at which endermen can follow you from in blocks
+		Follow_Distance = 20.0
+		#Percentage chance increase added to the base chance per luck attribute
+		#Range: 0.0 ~ 1.0
+		Luck_Factor = 0.01
+		#Enable compat to disable endermen static from enhanced visuals
+		EnhancedVisuals_Compat = true
+		#Health multiplier of summoned enderman
+		Enderman_Health_Multiplier = 1.5
+		#Damage multiplier of summoned enderman
+		Enderman_Damage_Multiplier = 1.5
+
+	[Artifacts.Enderian_Eye]
+		#Max teleportation radius
+		Radius = 25
+		#Cooldown for teleporting
+		Cooldown = 5.0
+
+	[Artifacts.Enderian_Scarf]
+		#Damage reduction in percentage
+		Damage_Reduction = 0.08
+
+	[Artifacts.Enderian_Treads]
+		#Speed increase gained in percentage
+		Speed_Increase = 0.2
+		#Cooldown for blinking in seconds
+		Cooldown = 3.0
+
+	[Artifacts.Envenomed_Quiver]
+		#Increased arrow damage dealt in percentage
+		Arrow_Damage = 1.15
+		#Increased arrow velocity in percentage
+		Arrow_Velocity = 0.1
+		#Level of poison inflicted
+		#Range: 1 ~ 5
+		Poison_Level = 1
+		#Duration of the poison effect in seconds
+		Poison_Duration = 5
+		#Level of poison inflicted
+		#Range: 1 ~ 5
+		Wither_Level = 1
+		#Duration of the wither effect in seconds
+		Wither_Duration = 5
+		#Chance to not consume arrows in percentage
+		Save_Arrow_Chance = 0.2
+		#Percentage chance increase added to the base chance per luck attribute
+		#Range: 0.0 ~ 1.0
+		Luck_Factor = 0.02
+
+	[Artifacts.Fire_Stone]
+		#Increased damage dealt in percentage
+		Damage_Dealt = 1.3
+		#Chance to set enemies ablaze
+		Chance = 0.25
+		#Duration of enemies on fire in seconds
+		Duration = 3
+		#Percentage chance increase added to the base chance per luck attribute
+		#Range: 0.0 ~ 1.0
+		Luck_Factor = 0.025
+
+	[Artifacts.Frost_Gauntlet]
+		#Attack Damage increase
+		Attack_Damage = 2
+		#Attack Speed increase
+		Attack_Speed = 0.0
+		#Damage that frosted wounds deals per second
+		Frosted_Wounds_Damage = 2
+		#Duration of frosted wounds in seconds
+		Frosted_Wounds_Duration = 10
+		#Increased damage dealt to targets inflicted with frosted wounds in percentage
+		Damage_Received = 0.25
+
+	[Artifacts.Frosted_Shield]
+		#Damage reduction given when below 50% of max health in percentage
+		Damage_Reduction = 0.25
+
+	[Artifacts.Frozen_Quiver]
+		#Increased arrow damage dealt in percentage
+		Arrow_Damage = 1.05
+		#Increased arrow velocity in percentage
+		Arrow_Velocity = 0.1
+		#Chance to not consume arrows in percentage
+		Save_Arrow_Chance = 0.4
+		#The number that gets multiplied with damage dealt
+		Multiplier = 10
+		#Percentage chance increase added to the base chance per luck attribute
+		#Range: 0.0 ~ 1.0
+		Luck_Factor = 0.02
+
+	[Artifacts.Gilded_Scarf]
+		#Damage reduction in percentage
+		Damage_Reduction = 0.12
+		#Increased damage dealt in percentage
+		Damage_Dealt = 1.1
+
+	[Artifacts.Golden_Headgear]
+		#Armor increase
+		Armor = 2.0
+		#Arrow damage reduction in percentage
+		Damage_Reduction = 0.1
+		#Enable compat to enable headshot damage reduction
+		FirstAid_Compat = true
+		#Headshot damage reduction in percentage
+		Headshot_Damage_Reduction = 0.08
+
+	[Artifacts.Grave_Scroll]
+		#Grave scroll use time in ticks
+		Use_Time = 64
+		#Grave scroll cooldown in seconds
+		Cooldown = 0
+		#Does grave scroll have enchantment glow
+		Glow = false
+		#Can grave scrolls work from other dimensions
+		Interdimensional = true
+
+	[Artifacts.Guardian_Thorn_Necklace]
+		#Armor increase
+		Armor = 1
+		#Amount of armor points that are ignored from armor piercing
+		Armor_Piercing = 5
+		#Thorn damage dealt when hit
+		Thorns_Damage = 2
+
+	[Artifacts.Hero_Shield]
+		#Amount of hits taken until damage is ignored
+		Hits = 5
+		#Explosion damage reduction in percentage
+		Explosion_Damage_Reduction = 0.75
+		#Level of resistance hero shield provides
+		Level = 1
+		#Enable compat to disable explosion overlay from enhanced visuals
+		EnhancedVisuals_Compat = true
+		#Enable compat to add a chance to ignore headshots from first aid
+		FirstAid_Compat = true
+		#Chance to ignore headshots in percentage
+		Ignore_Chance = 0.1
+
+	[Artifacts.High_Jumpers]
+		#Speed increase gained in percentage
+		Speed_Increase = 0.1
+
+	[Artifacts.Holy_Mantle]
+		#Cooldown of holy mantle damage shield in seconds
+		Cooldown = 8
+		#Chance  to gain absorption hearts upon blocking damage in percentage
+		Absorption_Chance = 0.25
+		#Maximum absorption hearts able to be obtained by holy mantle
+		Max_Hearts = 3
+		#Percentage chance increase added to the base chance per luck attribute
+		Luck_Factor = 0.05
+
+	[Artifacts.Ice_Stone]
+		#Increased damage dealt in percentage
+		Damage_Dealt = 1.1
+		#Chance to freeze enemies
+		Chance = 0.25
+		#Duration of enemies frozen in seconds
+		Duration = 8
+		#Enable compat to use ice and fire's freezing mechanic
+		IceandFire_Compat = true
+		#Chance to encase enemies in ice (iceandfire)
+		Encase_Chance = 0.1
+		#Duration of how long enemies stay encased in ice for (iceandfire)
+		Encased_Duration = 5
+		#Percentage chance increase added to the base chance per luck attribute
+		#Range: 0.0 ~ 1.0
+		Luck_Factor = 0.025
+
+	[Artifacts.Leather_Treads]
+		#Speed increase gained in percentage
+		Speed_Increase = 0.05
+
+	[Artifacts.Lucky_Emerald_Ring]
+		#Increased damage dealt against illagers in percentage
+		Damage_Dealt = 1.25
+		#Chance for on hit to drop an emerald
+		Emerald_Chance = 0.05
+		#Percentage chance increase added to the base chance per luck attribute
+		#Range: 0.0 ~ 1.0
+		Luck_Factor = 0.01
+		#Amount of increased luck
+		Luck_Increase = 1
+
+	[Artifacts.Magic_Quiver]
+		#Increased arrow damage dealt in percentage
+		Arrow_Damage = 1.1
+		#Increased arrow velocity in percentage
+		Arrow_Velocity = 0.1
+		#Chance to not consume arrows in percentage
+		Save_Arrow_Chance = 0.2
+		#Percentage chance increase added to the base chance per luck attribute
+		#Range: 0.0 ~ 1.0
+		Luck_Factor = 0.02
+
+	[Artifacts.Mechanical_Claw]
+		#Damage increased in percentage
+		Damage_Increase = 0.15
+		#Speed increased in percentage
+		Speed_Increase = 0.1
+		#Chance to inflict bleed onto hit enemies
+		Bleed_Chance = 0.25
+		#Damage that bleed deals per second
+		Bleed_Damage = 1
+		#Duration of bleed in seconds
+		Bleed_Duration = 5
+		#Increased damage dealt to targets inflicted with bleed in percentage
+		Damage_Received = 0.1
+		#Percentage chance increase added to the base chance per luck attribute
+		#Range: 0.0 ~ 1.0
+		Luck_Factor = 0.05
+		#Blacklist for entities that cannot be affected by bleed
+		Blacklisted_Entities = []
+
+	[Artifacts.Mechanical_Gears]
+		#Speed increase gained in percentage
+		Speed_Increase = 0.02
+		#Chance to dodge attacks in percentage
+		Dodge_Chance = 0.05
+		#Percentage chance increase added to the base chance per luck attribute
+		#Range: 0.0 ~ 1.0
+		Luck_Factor = 0.01
+
+	[Artifacts.Mechanical_Glove]
+		#Attack Damage increase
+		Attack_Damage = 1
+		#Attack Speed increase in percentage
+		Attack_Speed = 0.1
+
+	[Artifacts.Melody_Plushie]
+		#Max Health Increase percentage
+		Max_Health = 0.2
+		#Level of health boost from waking up
+		Health_Boost_Level = 2
+		#Duration of health boost in seconds
+		Duration = 240
+		#Level regeneration melody plushie provides
+		Regen_Level = 1
+
+	[Artifacts.Molten_Quiver]
+		#Increased arrow damage dealt in percentage
+		Arrow_Damage = 1.15
+		#Increased arrow velocity in percentage
+		Arrow_Velocity = 0.1
+		#Increased on fire bonus arrow damage in percentage
+		On_Fire_Bonus = 1.05
+		#Duration of enemies on fire in seconds
+		Fire_Duration = 5
+		#Chance to not consume arrows in percentage
+		Save_Arrow_Chance = 0.2
+		#Percentage chance increase added to the base chance per luck attribute
+		#Range: 0.0 ~ 1.0
+		Luck_Factor = 0.02
+
+	[Artifacts.Natures_Mantle]
+		#Increased speed gained in percentage
+		Speed_Increase = 0.1
+
+	[Artifacts.Necroplasm_Amulet]
+		#Chance to heal
+		Heal_Chance = 0.5
+		#Amount of health gained from attacking
+		Heal_Amount = 2.0
+		#Chance to apply poison
+		Poison_Chance = 0.6
+		#Level of poison inflicted
+		#Range: 1 ~ 5
+		Poison_Level = 1
+		#Duration of the poison effect in seconds
+		Poison_Duration = 5
+		#Chance to apply wither
+		Wither_Chance = 0.6
+		#Level of wither inflicted
+		#Range: 1 ~ 5
+		Wither_Level = 1
+		#Duration of the wither effect in seconds
+		Wither_Duration = 5
+		#Percentage chance increase added to the base chance per luck attribute
+		#Range: 0.0 ~ 1.0
+		Luck_Factor = 0.05
+
+	[Artifacts.Netherite_Headgear]
+		#Armor increase
+		Armor = 3.0
+		#Arrow damage reduction in percentage
+		Damage_Reduction = 0.15
+		#Enable compat to enable headshot damage reduction
+		FirstAid_Compat = true
+		#Headshot damage reduction in percentage
+		Headshot_Damage_Reduction = 0.12
+
+	[Artifacts.Obsidian_Shield]
+		#Fire damage reduction in percentage
+		Fire_Damage_Reduction = 0.5
+
+	[Artifacts.Obsidian_Skull]
+		#Fire damage reduction in percentage
+		Fire_Damage_Reduction = 0.5
+
+	[Artifacts.Phantom_Thread]
+		#Can phantom thread be applied to head slot items
+		Head = true
+		#Can phantom thread be applied to chest slot items
+		Chest = true
+		#Can phantom thread be applied to leg slot items
+		Legs = true
+		#Can phantom thread be applied to feet slot items
+		Feet = true
+		#Does phantom thread have enchantment glow
+		Glow = true
+
+	[Artifacts.Recall_Potion]
+		#Recall potion use time in ticks
+		Use_Time = 32
+		#Recall potion cooldown in seconds
+		Cooldown = 0
+		#Can recall potion work from other dimensions
+		Interdimensional = false
+		#Does recall potion have enchantment glow
+		Glow = false
+		#Main ingredient used to brew recall potions
+		Ingredient = "minecraft:ender_pearl"
+
+	[Artifacts.Ruby_Ring]
+		#Damage increased for every health threshold in percentage
+		Damage_Increase = 0.05
+		#Health threshold for each damage increase
+		Health_Threshold = 20.0
+		#Max health cap for the damage increase
+		Health_Cap = 60.0
+
+	[Artifacts.Sculk_Treads]
+		#Speed increase gained in percentage
+		Speed_Increase = 0.25
+
+	[Artifacts.Shackle]
+		#Armor increase
+		Armor = 1
+
+	[Artifacts.Shadow_Aegis]
+		#Amount of hits taken until damage is ignored
+		Hits = 5
+		#Explosion damage reduction in percentage
+		Explosion_Damage_Reduction = 0.8
+		#Level of resistance shadow aegis provides
+		Level = 2
+		#Enable compat to disable explosion overlay from enhanced visuals
+		EnhancedVisuals_Compat = true
+		#Enable compat to add a chance to ignore headshots from first aid
+		FirstAid_Compat = true
+		#Chance to ignore headshots in percentage
+		Ignore_Chance = 0.15
+
+	[Artifacts.Spectre_Amulet]
+		#Chance to heal
+		Heal_Chance = 0.4
+		#Amount of health gained from attacking
+		Heal_Amount = 2.0
+		#Percentage chance increase added to the base chance per luck attribute
+		#Range: 0.0 ~ 1.0
+		Luck_Factor = 0.05
+
+	[Artifacts.Stealth_Manual]
+		#Sneak speed increase in percentage
+		Sneak_Speed = 0.5
+
+	[Artifacts.Storm_Fang]
+		#Speed increase in percentage
+		Speed_Increase = 0.25
+		#Shock damage dealt from the storm shock ability
+		Shock_Damage = 8
+		#Maximum radius of the storm shock ability
+		Shock_Radius = 10
+		#Mana cost of the storm shock ability
+		Mana_Cost = 25
+		#Storm shock ability cooldown in seconds
+		Cooldown = 8.0
+
+	[Artifacts.Red_Belt]
+		#Dodge distance increase in percentage
+		Dodge_Distance = 1.25
+
+	[Artifacts.Rogue_Belt]
+		#Sneak speed increase in percentage
+		Dodge_Distance = 0.5
+
+	[Artifacts.Tainted_Mirror]
+		#Makes players take only half of the damage they deal by the mirror instead of full damage
+		Reduced_Player_Damage = true
+
+	[Artifacts.True_Enderian_Scarf]
+		#Damage reduction in percentage
+		Damage_Reduction = 0.1
+		#Chance to evade an attack
+		Evade_Chance = 0.1
+		#Amount of reach gain
+		Reach_Gain = 1.0
+		#Percentage chance increase added to the base chance per luck attribute
+		#Range: 0.0 ~ 1.0
+		Luck_Factor = 0.01
+		#Enable compat to disable endermen static from enhanced visuals
+		EnhancedVisuals_Compat = true
+
+	[Artifacts.Vanir_Mask]
+		#Increased damage dealt to hit enemies
+		Damage_Increase = 2.0
+		#Increased max health gained in percentage
+		Health_Increase = 0.1
+		#Increased speed gained in percentage
+		Speed_Increase = 0.1
+		#Increased armor gained in percentage
+		Armor_Increase = 0.1
+		#Increased armor toughness gained in percentage
+		Armor_Toughness_Increase = 0.1
+
+	[Artifacts.Venom_Amulet]
+		#Chance to apply poison
+		Poison_Chance = 0.4
+		#Level of poison inflicted
+		#Range: 1 ~ 5
+		Poison_Level = 1
+		#Duration of the poison effect in seconds
+		Duration = 5
+		#Percentage chance increase added to the base chance per luck attribute
+		#Range: 0.0 ~ 1.0
+		Luck_Factor = 0.05
+
+	[Artifacts.Venom_Stone]
+		#Increased damage dealt in percentage
+		Damage_Dealt = 1.2
+		#Chance to inflict poison
+		Chance = 0.25
+		#Level of the poison effect
+		#Range: 1 ~ 5
+		Poison_Level = 2
+		#Duration of the poison effect in seconds
+		Duration = 5
+		#Chance to convert poison into a more deadly poison
+		Deadly_Chance = 0.15
+		#Percentage chance increase added to the base chance per luck attribute
+		#Range: 0.0 ~ 1.0
+		Luck_Factor = 0.025
+
+	[Artifacts.Wooden_Headgear]
+		#Armor increase
+		Armor = 1.0
+		#Arrow damage reduction in percentage
+		Damage_Reduction = 0.05
+		#Enable compat to enable headshot damage reduction
+		FirstAid_Compat = true
+		#Headshot damage reduction in percentage
+		Headshot_Damage_Reduction = 0.04
+
+	[Artifacts.Wormhole_Potion]
+		#Wormhole potion use time in ticks
+		Use_Time = 32
+		#Wormhole potion cooldown in seconds
+		Cooldown = 30
+		#Can wormhole potion work from other dimensions
+		Interdimensional = true
+		#Does wormhole potion have enchantment glow
+		Glow = false
+		#Main ingredient used to brew wormhole potions
+		Ingredient = "minecraft:ender_pearl"
+
+#Global soul settings for all of their stats and abilities
+[Souls]
+
+	[Souls.Envy]
+		#Passive effect applied by this soul
+		Passive_Effect = "minecraft:invisibility"
+		#Amount of magic damage gained per stage, this config is unused if apothecary is installed
+		Magic_Damage = 0.1
+		#Amount of damage that is converted into magic damage per stage
+		Magic_Damage_Conversion = 0.1
+		#Multiplier that applies to the damage the mana shield takes, based on the damage dealt to it
+		Mana_Shield_Damage_Multiplier = 3.0
+		#Mana cost per second of using flight
+		Flight_Mana_Cost = 4.0
+		#Mana required to start flying, any number under this value wont allow flight
+		Flight_Start_Threshold = 10.0
+		#Mana required to enable soul mana shield, any number under this value wont enable the shield
+		Mana_Shield_Start_Cost = 50.0
+		#Mana cost for enabling the soul mana shield, this amount of mana is taken away from the player upon enabling
+		Mana_Shield_Mana_Cost = 50.0
+		#Diminishing returns factor for mana shield damage absorption, this number is raised to the power of the damage dealt
+		Diminishing_Returns_Factor = 0.75
+		#The amount of incoming damage needed to be taken before the diminishing factor is active
+		Diminishing_Returns_Threshold = 10.0
+		#Every armor point adds to the total damage multiplier for the mana shield
+		Armor_Multiplier = 0.025
+		#Every armor toughness point adds to the total damage multiplier for the mana shield
+		Armor_Toughness_Multiplier = 0.05
+		#Enable mana shield sound effects
+		Mana_Shield_Sounds = true
+		#Soul Attributes
+		#Format: "attribute;base;(per stage) increment;operation"
+		#Operations: ADDITION, MULTIPLY_BASE, MULTIPLY_TOTAL
+		envy_attributes = ["apothecary:magic_damage;0.20;0.075;MULTIPLY_BASE", "minecraft:generic.movement_speed;0.05;0.05;MULTIPLY_BASE", "apothecary:jump_height;0.0;0.05;MULTIPLY_BASE", "minecraft:generic.attack_damage;-0.05;-0.05;MULTIPLY_BASE", "minecraft:generic.armor;-0.10;-0.10;MULTIPLY_BASE", "minecraft:generic.knockback_resistance;-0.30;-0.05;MULTIPLY_BASE"]
+
+		[Souls.Envy.Evolve]
+			#Damage required to evolve from stage 1 -> 2
+			Stage2 = 2000.0
+			#Damage required to evolve from stage 2 -> 3
+			Stage3 = 5000.0
+			#Damage required to evolve from stage 3 -> 4
+			Stage4 = 25000.0
+			#Damage required to evolve from stage 4 -> 5
+			Stage5 = 50000.0
+
+		[Souls.Envy.Irons_Spellbooks]
+			#Multiplier that applies to the damage the mana shield takes, based on the damage dealt to it
+			Mana_Shield_Damage_Multiplier = 5.0
+			#Total time the player can fly until their mana runs out in seconds
+			Flight_Time = 40.0
+			#Mana required to start flying, any number under this value wont allow flight
+			Flight_Start_Threshold = 50.0
+			#Mana to take away every tick on top of the flight time
+			Flight_Mana_Offset = 0.06
+			#Mana required to enable soul mana shield, any number under this value wont enable the shield
+			Mana_Shield_Start_Threshold = 250.0
+			#Mana cost for enabling the soul mana shield, this amount of mana is taken away from the player upon enabling
+			Mana_Shield_Mana_Cost = 200.0
+			#Every armor point adds to the total damage multiplier for the mana shield
+			Armor_Multiplier = 0.1
+			#Every armor toughness point adds to the total damage multiplier for the mana shield
+			Armor_Toughness_Multiplier = 0.2
+			#The diminishing factor for max mana, this number is raised to the power of every 100 max mana (100 = 1)
+			Max_Mana_Scale = 0.25
+			#Reduces spell mana costs by this amount in percentage
+			Spell_Cost_Reduction = 0.25
+
+		[Souls.Envy.First_Aid]
+			#Number that is added to the multiplier when first aid is installed, e.g... multiplier = 3, (this) = 2, final = 5
+			Mana_Shield_Added_Damage_Multiplier = 2.0
+
+	[Souls.Wrath]
+		#Passive effect applied by this soul
+		Passive_Effect = "minecraft:strength"
+		#Chance every hit to gain the sinful effect
+		Sinful_Chance = 0.3
+		#Duration of the sinful effect gained
+		Sinful_Duration = 110
+		#Max level the sinful effect can reach
+		Sinful_Max_Level = 5
+		#Amount of damage percentage added per sinful stack
+		Annihilation_Damage_Multiplier = 0.2
+		#Max amount of annihilation stacks the player can achieve
+		Annihilation_Max_Stacks = 5
+		#Soul Attributes
+		#Format: "attribute;base;(per stage) increment;operation"
+		#Operations: ADDITION, MULTIPLY_BASE, MULTIPLY_TOTAL
+		wrath_attributes = ["minecraft:generic.attack_damage;0.10;0.10;MULTIPLY_BASE", "minecraft:generic.attack_speed;0.03;0.03;MULTIPLY_BASE", "minecraft:generic.knockback_resistance;0.0;0.25;ADDITION", "minecraft:generic.armor;-0.05;-0.05;MULTIPLY_BASE", "minecraft:generic.armor_toughness;-0.05;-0.05;MULTIPLY_BASE", "apothecary:magic_shielding;-1.0;-1.0;ADDITION"]
+
+		[Souls.Wrath.Stage4]
+			#Chance every hit to gain the sinful effect
+			Sinful_Chance = 0.15
+			#Duration of the sinful effect gained
+			Sinful_Duration = 110
+			#Max level the sinful effect can reach
+			Sinful_Max_Level = 3
+
+		[Souls.Wrath.Evolve]
+			#Damage required to evolve from stage 1 -> 2
+			Stage2 = 2000.0
+			#Damage required to evolve from stage 2 -> 3
+			Stage3 = 5000.0
+			#Damage required to evolve from stage 3 -> 4
+			Stage4 = 25000.0
+			#Damage required to evolve from stage 4 -> 5
+			Stage5 = 50000.0
+
+#Chances for artifacts to appear in loot tables
+[Loot]
+
+	[Loot.Bezoar]
+		#Bezoar drop chance from cave spiders in percentage
+		Drop_Chance = 0.05
+
+	[Loot.Vitamins]
+		#Vitamins drop chance from elder guardians in percentage
+		Drop_Chance = 0.4
+
+	[Loot.Fast_Clock]
+		#Fast Clock drop chance from strays in percentage
+		Drop_Chance = 0.02
+
+	[Loot.Desert_Charm]
+		#Desert Charm drop chance from husks in percentage
+		Drop_Chance = 0.02
+
+	[Loot.Wither_Shard]
+		#Wither Shard drop chance from the wither in percentage
+		Drop_Chance = 0.25
+
+	[Loot.Shulker_Heart]
+		#Shulker Heart drop chance from shulkers in percentage
+		Drop_Chance = 0.1
+
+	[Loot.Enderian_Scarf]
+		#Enderian Scarf drop chance from endermen in percentage
+		Drop_Chance = 0.01
+
+	[Loot.Shackle]
+		#Shackle drop chance from zombies in percentage
+		Drop_Chance = 0.01
+
+	[Loot.Magic_Quiver]
+		#Magic Quiver drop chance from skeletons in percentage
+		Skeleton_Drop_Chance = 0.01
+		#Magic Quiver drop chance from pillagers in percentage
+		Pillager_Drop_Chance = 0.04
+		#Magic Quiver trade chance from fletcher villagers in percentage
+		Trade_Chance = 0.25
+
+	[Loot.Ender_Dragon_Claw]
+		#Ender Dragon Claw drop chance from the ender dragon in percentage
+		Drop_Chance = 0.25
+
+	[Loot.Ender_Dragon_Eye]
+		#Ender Dragon Eye drop chance from the ender dragon in percentage
+		Drop_Chance = 0.1
+
+	[Loot.Tainted_Mirror]
+		#Tainted Mirror drop chance from the warden in percentage
+		Drop_Chance = 0.1
+
+	[Loot.Cursed_Doll]
+		#Cursed Doll drop chance from witches in percentage
+		Drop_Chance = 0.02
+
+	[Loot.Red_Belt]
+		#Red Belt drop chance from piglin brutes in percentage
+		Drop_Chance = 0.05
+
+	[Loot.Melody_Plushie]
+		#Melody Plushie drop chance from cat morning gifts in percentage
+		Drop_Chance = 0.01
+
+	[Loot.Dune_Treads]
+		#Dune Treads loot chance from desert pyramids in percentage
+		Loot_Chance = 0.15
+
+	[Loot.Ruby_Ring]
+		#Ruby Ring loot chance from bastions in percentage
+		Loot_Chance = 0.05
+
+	[Loot.Ice_Crystal]
+		#Ice Crystal loot chance from igloos in percentage
+		Loot_Chance = 1.0
+
+	[Loot.Natures_Mantle]
+		#Natures Mantle loot chance from jungle temples in percentage
+		Loot_Chance = 0.2
+
+	[Loot.Broken_Heart]
+		#Broken Heart loot chance from simple dungeons in percentage
+		Loot_Chance = 0.05
+
+	[Loot.Storm_Fang]
+		#Storm Fang drop chance from charged creepers in percentage
+		Drop_Chance = 0.1
+
+	[Loot.Shadow_Dust]
+		#Shadow Dust loot chance from simple dungeons in percentage
+		Dungeon_Loot_Chance = 0.05
+		#Shadow Dust loot chance from ancient cities in percentage
+		Ancient_City_Loot_Chance = 0.05
+
+	[Loot.Holy_Mantle]
+		#Holy Mantle trade chance from max level cleric villagers in percentage
+		Trade_Chance = 0.05
+
+	[Loot.Stealth_Manual]
+		#Stealth Manual trade chance from max level cartographer villagers in percentage
+		Trade_Chance = 0.25
+
+	[Loot.Sculk_Lens]
+		#Sculk Lens loot chance from ancient cities in percentage
+		Loot_Chance = 0.05
+
+	[Loot.Recall_Potion]
+		#Recall Potion loot chance from simple dungeons in percentage
+		Loot_Chance = 0.25
+
+	[Loot.Wormhole_Potion]
+		#Wormhole Potion loot chance from simple dungeons in percentage
+		Loot_Chance = 0.25
+
+	[Loot.Cobalt_Shield]
+		#Cobalt Shield loot chance from simple dungeon in percentage
+		Loot_Chance = 0.1
+
